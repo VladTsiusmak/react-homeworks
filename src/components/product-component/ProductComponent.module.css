@@ -1,0 +1,48 @@
+.productCard {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+    max-width: 500px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.productCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.productCard h2 {
+    font-size: 1.2rem;
+    color: #403d3d;
+    margin-bottom: 8px;
+}
+
+.productImage {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.productInfo {
+    font-size: 0.95rem;
+    color: #333;
+    margin: 6px 0;
+}
+
+.price {
+    font-weight: bold;
+    color: #03ff6f;
+}
+
+.discount {
+    color: #bf2919;
+}
+
+.rating {
+    font-weight: bold;
+    color: #e6c43e;
+}
