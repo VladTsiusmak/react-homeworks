@@ -1,38 +1,46 @@
 .productCard {
-    background-color: #fff;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     padding: 16px;
-    max-width: 500px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    text-align: justify;
-    line-height: 1.5;
-}
-
-.productCard:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
-}
-
-.productCard h2 {
-    font-size: 1.2rem;
-    color: #403d3d;
-    margin-bottom: 8px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
 .productImage {
     width: 100%;
-    height: auto;
-    border-radius: 8px;
+    max-width: 300px;
+    border-radius: 6px;
     margin-bottom: 12px;
 }
 
-.productInfo {
-    font-size: 0.95rem;
-    color: #333;
+.basicInfo p,
+.logistics p,
+.metaSection p {
     margin: 6px 0;
 }
 
+.tag {
+    margin-right: 6px;
+    color: #555;
+    font-weight: 500;
+}
+
+.reviewItem {
+    list-style: none;
+    margin-bottom: 12px;
+    background-color: #f9f9f9;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.reviewDate {
+    font-size: 12px;
+    color: #777;
+}
+
+.qrImage {
+    width: 100px;
+    margin-top: 8px;
+}
 .price {
     font-weight: bold;
     color: #03ff6f;
